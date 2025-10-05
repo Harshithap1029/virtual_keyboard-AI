@@ -1,0 +1,32 @@
+#python and virtual Envs
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+
+#=======================
+#Compiled files & libraries
+#=======================
+*.dll
+*.so
+*.dylib
+*.pyd
+
+#Jupyter Notebook
+.ipynb_checkpoints/
+
+#Logs and databases
+*.log
+*.sqlite3
+
+#VS code and system files
+.vscode/
+.DS_Store
+Thumbs.db 
+
+#Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
